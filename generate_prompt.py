@@ -148,6 +148,37 @@ def generate_linkedin_job_search_prompt(base_dir: Path) -> None:
     )
 
 
+def generate_linkedin_contact_finder_prompt(base_dir: Path) -> None:
+    """
+    Generate the LinkedIn contact finder prompt from template.
+
+    Reads:
+        - docs/linkedin-contact-finder-prompt.template.md (template)
+        - profile/job-description.md
+        - profile/resume.md
+
+    Outputs:
+        - docs/linkedin-contact-finder-prompt.md
+    """
+    template_path = base_dir / "docs" / "linkedin-contact-finder-prompt.template.md"
+    output_path = base_dir / "docs" / "linkedin-contact-finder-prompt.md"
+
+    profile_dir = base_dir / "profile"
+
+    replacements = {
+        "JOB_DESCRIPTION": read_file(profile_dir / "job-description.md"),
+        "RESUME": read_file(profile_dir / "resume.md"),
+        "SEARCH_PREFERENCES": "",  # Optional, leave empty by default
+    }
+
+    generate_prompt_from_template(
+        template_path=template_path,
+        output_path=output_path,
+        replacements=replacements,
+        remove_comments=True,
+    )
+
+
 # =============================================================================
 # Main Entry Point
 # =============================================================================
@@ -157,11 +188,9 @@ def main() -> None:
     # Get the base directory (where this script is located)
     base_dir = Path(__file__).parent.resolve()
 
-    # Generate LinkedIn job search prompt
-    generate_linkedin_job_search_prompt(base_dir)
-
-    # Add more prompt generators here as needed
-    # e.g., generate_cold_message_prompt(base_dir)
+    # Comment in/out the generators you want to run:
+    # generate_linkedin_job_search_prompt(base_dir)
+    generate_linkedin_contact_finder_prompt(base_dir)
 
 
 if __name__ == "__main__":

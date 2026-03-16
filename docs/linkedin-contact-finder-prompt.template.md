@@ -210,71 +210,6 @@ site:linkedin.com/in "[Company Name]" "[School Name]" ("Computer Science" OR "En
 - Posts containing "we're hiring", "join my team", "growing the team"
 - Manages the specific tech stack or product mentioned in JD
 
-### 3.3 Find Future Peers
-
-**Goal**: Identify 3-5 current employees in similar roles
-
-**Steps**:
-1. In Company People tab, search the exact job title from JD
-2. Also try variations:
-   - Without seniority prefix (e.g., "Data Engineer" instead of "Senior Data Engineer")
-   - Common alternatives (e.g., "ML Engineer" = "Machine Learning Engineer")
-3. Filter out managers/directors (look for IC titles only)
-4. Prioritize:
-   - 2nd degree connections
-   - Those with matching tech stack in their profile
-   - Recently active profiles
-
-**Verification signals**:
-- Title matches or is adjacent to target role
-- Tech stack in profile matches JD requirements
-- Same team/product mentioned
-
-### 3.4 Find Alumni
-
-**Goal**: Identify 3-5 employees who share the candidate's educational background
-
-**Search Strategy (execute in order of effectiveness)**:
-
-**Method A: Company People + School Keyword**
-1. In Company People tab, type school name in search
-2. Review results for any employees who attended the same school
-
-**Method B: Company People + School Filter**
-1. In Company People tab, click "All filters"
-2. Look for "Schools" filter
-3. Select candidate's school(s)
-4. Browse results
-
-**Method C: Google X-Ray**
-```
-site:linkedin.com/in "[Company Name]" "[School Name]"
-```
-Add major/department for precision:
-```
-site:linkedin.com/in "[Company Name]" "[School Name]" ("Computer Science" OR "Engineering")
-```
-
-**Method D: LinkedIn Alumni Tool**
-1. Navigate to `linkedin.com/school/[school-name]/people/`
-2. Use "Where they work" filter to select target company
-3. Optionally filter by "What they studied"
-
-**Alumni Prioritization**:
-| Priority | Criteria |
-|----------|----------|
-| Highest | Same major + Same team/function |
-| High | Same school + Similar role |
-| Medium | Same school + Any role |
-| Bonus | Recent graduate (within 5 years) |
-| Bonus | 2nd degree connection |
-
-**Why Alumni Matter**:
-- Natural trust and connection point
-- Higher response rate than cold outreach
-- Willing to share insider information
-- More likely to refer, even if not in target team
-
 ## Phase 4: Profile Data Collection
 
 For each identified contact, click into their profile and collect:
@@ -317,32 +252,64 @@ category	name	title	location	school_match	connection_degree	recent_activity	link
 ```tsv
 category	name	title	location	school_match	connection_degree	recent_activity	linkedin_url	outreach_angle
 Alumni	Sarah Chen	Senior Data Engineer	San Francisco, CA	Same Major	2nd	Active this week	https://linkedin.com/in/sarahchen	Fellow CMU CS alum, same team function
+Alumni	David Park	Software Engineer	Boston, MA	Same School	2nd	None visible	https://linkedin.com/in/davidpark	NYU alum, engineering team
+Future Peer	Alex Kim	Data Engineer	New York, NY	N/A	2nd	Active this week	https://linkedin.com/in/alexkim	Same role, can share team insights
+Future Peer	Emily Wang	Data Scientist	Boston, MA	N/A	2nd	Posted project 1w ago	https://linkedin.com/in/emilywang	Similar role, recently active
 Recruiter	Mike Johnson	Technical Recruiter	Remote	N/A	2nd	Posted hiring 3d ago	https://linkedin.com/in/mikejohnson	Recently posted about data roles
-Future Peer	Alex Kim	Data Engineer	New York, NY	N/A	2nd	None visible	https://linkedin.com/in/alexkim	Same role, can share team insights
 Hiring Manager	Jennifer Lee	Head of Data Engineering	San Francisco, CA	N/A	3rd	Posted "growing team" 1w ago	https://linkedin.com/in/jenniferlee	Direct HM, recently mentioned hiring
 ```
 
-### Sorting Rules
+### Sorting Rules (Response Rate Priority)
 
-Within each category, sort by:
+**Global sorting by category (in this order):**
+1. Alumni (highest response rate)
+2. Future Peer
+3. Recruiter
+4. Hiring Manager (lowest response rate)
+
+**Within each category, sort by:**
 1. Connection degree (2nd before 3rd)
 2. Recent activity (active profiles first)
-3. School match quality (for Alumni)
+3. School match quality (for Alumni: Same Major > Same School)
 
-## Recommended Outreach Priority
+### Output Limits
+
+| Category | Min | Max |
+|----------|-----|-----|
+| Alumni | 3 | 7 |
+| Future Peer | 3 | 7 |
+| Recruiter | 2 | 5 |
+| Hiring Manager | 1 | 3 |
+| **Total** | - | **20** |
+
+## Recommended Outreach Strategy
 
 After generating the contact list, provide a brief recommendation:
 
 ```
-## Outreach Priority Recommendation
+## Outreach Strategy
 
-1. **Alumni** (Highest response rate - natural connection point)
-2. **Recruiter** (Fast response - it's their job)
-3. **Future Peer** (Willing to chat - low pressure)
-4. **Hiring Manager** (Last - requires most preparation)
+### Phase 1: Intelligence Gathering (Week 1)
+Contact Alumni and Peers first to:
+- Confirm who the actual Hiring Manager is
+- Learn about team culture and interview process
+- Get potential referrals
 
-### Suggested First Contact: [Name]
-Reason: [Why this person is the best starting point]
+**Suggested First Contact:** [Alumni Name]
+**Reason:** [Why - e.g., same major, same team, recently active]
+
+### Phase 2: Direct Outreach (Week 2)
+After gathering intel:
+- Contact Recruiter with referral mention if available
+- Contact HM only if confirmed and with strong angle
+
+### Response Rate Expectations
+| Category | Expected Response Rate |
+|----------|------------------------|
+| Alumni | 40-60% |
+| Future Peer | 30-50% |
+| Recruiter | 20-40% |
+| Hiring Manager | 5-15% |
 ```
 
 ## Error Handling
