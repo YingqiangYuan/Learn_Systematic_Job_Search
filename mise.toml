@@ -18,3 +18,15 @@ run = "rm -r .venv"
 [tasks.inst]
 description = "💾 Install Python dependencies (dev, test, doc, etc.) via uv"
 run = "uv sync --all-extras"
+
+[tasks.gen-job-search]
+description = "📝 Generate LinkedIn job search prompt"
+run = "python prompt_generator.py job-search"
+
+[tasks.gen-contact-finder]
+description = "📝 Generate LinkedIn contact finder prompt"
+run = "python prompt_generator.py contact-finder"
+
+[tasks.gen-cold-message]
+description = "📝 Generate LinkedIn cold message prompt"
+run = "python prompt_generator.py cold-message"
