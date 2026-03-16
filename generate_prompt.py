@@ -179,6 +179,42 @@ def generate_linkedin_contact_finder_prompt(base_dir: Path) -> None:
     )
 
 
+def generate_linkedin_cold_message_prompt(base_dir: Path) -> None:
+    """
+    Generate the LinkedIn cold message prompt from template.
+
+    Reads:
+        - docs/linkedin-cold-message-prompt.template.md (template)
+        - profile/resume.md
+        - profile/job-description.md
+        - profile/code-message-target-person.md
+        - profile/code-message-out-reach-key.md
+        - profile/code-message-outcome.md
+
+    Outputs:
+        - docs/linkedin-cold-message-prompt.md
+    """
+    template_path = base_dir / "docs" / "linkedin-cold-message-prompt.template.md"
+    output_path = base_dir / "docs" / "linkedin-cold-message-prompt.md"
+
+    profile_dir = base_dir / "profile"
+
+    replacements = {
+        "RESUME": read_file(profile_dir / "resume.md"),
+        "JOB_DESCRIPTION": read_file(profile_dir / "job-description.md"),
+        "TARGET_PERSON": read_file(profile_dir / "code-message-target-person.md"),
+        "OUTREACH_KEY": read_file(profile_dir / "code-message-out-reach-key.md"),
+        "OBJECTIVE": read_file(profile_dir / "code-message-outcome.md"),
+    }
+
+    generate_prompt_from_template(
+        template_path=template_path,
+        output_path=output_path,
+        replacements=replacements,
+        remove_comments=True,
+    )
+
+
 # =============================================================================
 # Main Entry Point
 # =============================================================================
@@ -190,7 +226,8 @@ def main() -> None:
 
     # Comment in/out the generators you want to run:
     # generate_linkedin_job_search_prompt(base_dir)
-    generate_linkedin_contact_finder_prompt(base_dir)
+    # generate_linkedin_contact_finder_prompt(base_dir)
+    generate_linkedin_cold_message_prompt(base_dir)
 
 
 if __name__ == "__main__":
