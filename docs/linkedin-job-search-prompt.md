@@ -77,22 +77,19 @@ Courses: Machine Learning, Mathematical Modeling, Database Management
 - Objective: Find a full time job in Data Scientist, Machine Learning Engineer or related job family
 - Current Situation: Master of Science in Applied Mathematics, graduated on Feb 2026, Bachelor of Science in Computational and Applied Mathematics, Minor in Computer Science, graduated on May 2024
 - Visa Status: F1，need H1B Sponsor
+
+
 </objective>
 
 <narrative>
+TODO ...
+
 </narrative>
 
 ## Additional Requirements
 
-{{ADDITIONAL_REQUIREMENTS}}
-<!--
-Example:
-- Output limit: 20 positions
-- Only include jobs posted within the last 7 days
-- Exclude contract/temporary positions
-- Focus on positions that don't require clearance
-- Prioritize companies with known good engineering culture
--->
+
+
 
 ## Execution Instructions
 
