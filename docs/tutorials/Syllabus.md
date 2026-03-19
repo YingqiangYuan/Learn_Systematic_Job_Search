@@ -5,3 +5,7 @@ This course teaches you how to use AI to systematically search for jobs, find in
 ## 01-Search-Job-Find-Contact-Send-Message
 
 Learn to use three AI-powered tools for systematic job hunting: (1) LinkedIn Job Search to find and filter matching positions using Claude for Chrome, (2) Contact Finder to identify alumni, peers, recruiters, and hiring managers at target companies, and (3) Cold Message Writer to generate personalized outreach. Includes a complete Nasdaq Data Scientist example with real outputs.
+
+## 02-Job-Query-And-Target-Company
+
+Building on your profile setup, learn two AI slash commands for search strategy planning. `/job-query` generates optimized search keywords across three layers (precision, coverage, broad) with platform-specific filters. `/job-company` researches target companies, finds their careers pages, and evaluates H1B friendliness. Outputs ready-to-use TSV files for immediate job hunting.
