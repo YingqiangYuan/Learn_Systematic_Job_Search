@@ -1,0 +1,80 @@
+company	career_url	industry	size	h1b_friendly	description
+Google	https://www.google.com/about/careers/applications/	Big Tech	Enterprise	Yes	World leader in search, cloud, and AI; strong new grad programs with Data Science and ML roles; Research division hiring for NLP and AI positions; extensive H1B sponsorship history
+Meta	https://www.metacareers.com/	Big Tech	Enterprise	Yes	Social media and VR leader building AI with Llama LLM models; hires Data Scientists for ads, AI research, and product analytics; strong H1B track record
+Amazon	https://www.amazon.jobs/en/	Big Tech / E-commerce	Enterprise	Yes	E-commerce and cloud (AWS) giant; extensive Data Science roles in personalization, forecasting, and ML; large new grad hiring programs; major H1B sponsor
+Microsoft	https://careers.microsoft.com/	Big Tech	Enterprise	Yes	Enterprise software and cloud (Azure) leader; AI research division in NYC and Redmond; Data Science roles across products; strong H1B sponsorship
+Apple	https://jobs.apple.com/en-us/search	Big Tech	Enterprise	Yes	Consumer hardware and services; ML and Siri team hiring Data Scientists; Finance and analytics rotational programs available
+Netflix	https://jobs.netflix.com/	Media Tech	Large	Yes	Streaming leader with Data Science roles in content recommendation, quality of experience, and ads; new grad roles typically posted in Sept/Oct; high compensation
+NVIDIA	https://www.nvidia.com/en-us/about-nvidia/careers/	AI Hardware	Large	Yes	GPU and AI computing leader; hiring ML Engineers and Data Scientists for autonomous vehicles and AI research; ASIC Design and SW roles for new grads 2026
+Salesforce	https://careers.salesforce.com/en/jobs/	Enterprise SaaS	Enterprise	Yes	CRM and enterprise AI platform; Summer 2026 internships in AI Research, Software Engineering; Fortune 100 Best Companies to Work For
+Adobe	https://careers.adobe.com/us/en	Creative Software	Enterprise	Yes	Creative and document software leader; 2026 University Graduate Software Engineer positions available; strong benefits and learning culture
+Oracle	https://www.oracle.com/careers/	Enterprise Tech	Enterprise	Yes	Database and cloud infrastructure leader; OCI team building next-gen cloud; entry-level programs available; global presence
+IBM	https://www.ibm.com/careers	Enterprise Tech	Enterprise	Yes	AI and cloud consulting; announced tripling entry-level hiring in US in 2026; no-degree programs available; strong H1B sponsor
+Cisco	https://careers.cisco.com/	Networking	Enterprise	Yes	Networking and security leader; 3-12 month internships and co-ops; entry-level opportunities across engineering teams
+Intel	https://intel.wd1.myworkdayjobs.com/External	Semiconductor	Enterprise	Yes	Semiconductor manufacturer; Oregon site is global center for R&D; rolling internship hiring; H1B sponsorship available
+Qualcomm	https://www.qualcomm.com/company/careers	Semiconductor	Enterprise	Yes	5G and mobile chip leader; internships and early career positions in Americas; Summer 2026 internships including ML roles
+VMware	https://careers.vmware.com/main/	Cloud Software	Large	Likely	Cloud and virtualization (now part of Broadcom); hybrid cloud solutions; Summer 2026 internships available
+ServiceNow	https://careers.servicenow.com/	Enterprise SaaS	Large	Yes	AI-powered workflow platform; Fortune 100 Best Companies; Summer 2026 Software Engineer Internships; requires Python, Java, SQL proficiency
+Snowflake	https://careers.snowflake.com/us/en	Data Cloud	Large	Yes	AI Data Cloud leader; university recruiting with impactful internship projects; Engineering and Data Science roles available
+Databricks	https://www.databricks.com/company/careers	Data/AI Platform	Large	Yes	Data and AI platform built by Apache Spark creators; 2026 New Grad Software Engineer roles; Fall 2025-Summer 2026 graduates eligible
+Palantir	https://www.palantir.com/careers/	Data Analytics	Large	Yes	Data analytics for government and enterprise; Forward Deployed Software Engineer internships; above-average compensation with equity
+Uber	https://www.uber.com/us/en/careers/	Transportation Tech	Large	Yes	Ride-sharing and delivery platform; Engineering and ML roles for pricing, ETA, matching; 12-week internship program in SF, Seattle, NYC, LA
+JPMorgan Chase	https://www.jpmorganchase.com/careers	Finance	Enterprise	Yes	Global financial services leader; Data Science and quant roles; 2026 internship programs; strong H1B sponsorship history
+Goldman Sachs	https://www.goldmansachs.com/careers	Finance	Enterprise	Yes	Investment banking and asset management; recognized on World's Most Admired Companies; internships with real project involvement
+Morgan Stanley	https://www.morganstanley.com/careers/career-opportunities-search	Finance	Enterprise	Yes	Investment banking and wealth management; 2026 Summer Analyst Programs (10 weeks); Return to Work program available
+Capital One	https://www.capitalonecareers.com/	FinTech	Large	Yes	Tech-forward bank; 578 Technology jobs, 63 Data Scientist jobs currently open; Richmond, NYC, Plano locations; strong analytics culture
+Citadel	https://www.citadel.com/careers/	Hedge Fund	Large	Yes	Leading hedge fund; quantitative research and software roles; Python and C++ focus; applications open until March 2026
+Two Sigma	https://www.twosigma.com/careers/	Hedge Fund	Large	Yes	Quantitative hedge fund; 900+ technologists; First Year Software Engineering Internship 2026; data-driven investment strategies
+D. E. Shaw	https://www.deshaw.com/careers	Hedge Fund	Large	Yes	Quantitative investment firm; Summer 2026 Software Developer Intern (12 weeks); intellectually rigorous environment
+Jane Street	https://www.janestreet.com/join-jane-street/open-roles/	Quant Trading	Large	Yes	Quantitative trading firm; 2026 Summer Internships in ML Engineering, Quant Research, Quant Trading; hired from 103 universities
+Bloomberg	https://bloomberg.avature.net/careers/SearchJobs	Financial Data	Enterprise	Yes	Financial data and media company; Early Careers programs with full-time positions; Data Science and Engineering roles
+Stripe	https://stripe.com/jobs	FinTech	Large	Yes	Payments infrastructure platform; 12-16 week internships; visa sponsorship mentioned; SF and Dublin HQ
+Block (Square)	https://block.xyz/careers/jobs	FinTech	Large	Yes	Payments ecosystem (Square, Cash App, Afterpay); emerging talent programs for new grads; competitive compensation with equity
+PayPal	https://careers.pypl.com/home/	FinTech	Enterprise	Yes	Digital payments leader; Recent College Graduates (RCG) Program; fintech innovation focus
+Robinhood	https://careers.robinhood.com/	FinTech	Large	Likely	Democratizing finance; 12-16 week internships in engineering, finance, legal; Crypto operations roles available
+Plaid	https://plaid.com/careers	FinTech	Large	Yes	Financial API infrastructure; Engineering Manager and AI roles; NYC and SF offices; covers 12,000+ financial institutions
+Affirm	https://www.affirm.com/careers/	FinTech	Large	Likely	Buy now pay later leader; Software Engineering Intern and Apprentice roles; unlimited PTO and equity offered
+SoFi	https://www.sofi.com/careers/	FinTech	Large	Likely	Personal finance platform; University Recruiting for early career professionals; San Francisco HQ
+Coinbase	https://www.coinbase.com/careers	Crypto	Large	Yes	Crypto exchange; 12-week internships with visa sponsorship for international candidates; E-Verify participant
+Brex	https://www.brex.com/careers	FinTech	Large	Likely	Corporate card and spend platform; 2026 Software Engineer Internship (remote); April-December availability
+Chime	https://careers.chime.com/en/jobs/	FinTech	Large	Likely	Mobile banking platform; internships for students in bootcamps and universities; SF and Chicago offices
+Klarna	https://www.klarna.com/careers/	FinTech	Large	Likely	Buy now pay later leader; Great Place to Work certified; Stockholm HQ with US presence in NYC, LA, Columbus
+Walmart Labs	https://tech.walmart.com/content/walmart-global-tech/en_us/careers.html	E-commerce	Enterprise	Yes	Retail tech at scale; cutting-edge AI/ML, cloud, 5G; Live Better U tuition support; large H1B sponsor
+Target	https://corporate.target.com/careers	Retail	Enterprise	Yes	Retail innovation; supply chain, data science, and tech roles; Minneapolis HQ; entry-level and intern programs
+Instacart	https://www.instacart.careers/	Delivery Tech	Large	Likely	Grocery delivery platform; 2026-2027 APM program applications open March 2026; remote-first program
+DoorDash	https://careersatdoordash.com/	Delivery Tech	Large	Yes	Food delivery and logistics; 12-week internships in SF, Seattle, NYC, LA; competitive benefits with equity
+Shopify	https://www.shopify.com/careers	E-commerce	Large	Yes	E-commerce platform; remote-first with global opportunities; Engineering and Data Platform roles available
+Wayfair	https://www.wayfair.com/careers/jobs	E-commerce	Large	Likely	Home goods e-commerce; 3,000+ technologists; 10-week summer internships; Boston HQ
+Etsy	https://careers.etsy.com/	E-commerce	Large	Likely	Creative marketplace; Software Engineering Intern 2026; Data Scientist Analytics roles; mission-driven culture
+Chewy	https://careers.chewy.com/us/en	E-commerce	Large	Likely	Pet e-commerce; fulfillment and corporate roles; 20% employee discount; 401(k) matching
+eBay	https://jobs.ebayinc.com/us/en	E-commerce	Large	Yes	Global marketplace; Glassdoor Top 100 Best Places to Work; 112 open jobs; Honor Role veteran program
+OpenAI	https://openai.com/careers/	AI	Large	Yes	Leading AI research company; Residency 2026 program; 0-3 years experience roles in research and applied engineering
+Anthropic	https://www.anthropic.com/careers	AI	Large	Yes	AI safety company (Claude); Fellows Program for AI safety research; 200 Dublin jobs by 2027; competitive equity
+Cohere	https://cohere.com/careers	AI	Medium	Likely	Enterprise AI platform; Research and ML Engineering internships Spring 2026; enterprise LLM focus
+Hugging Face	https://apply.workable.com/huggingface/	AI	Medium	Likely	Open-source AI platform; ML Engineer roles; 11M+ user community; remote positions available globally
+Scale AI	https://scale.com/careers	AI/Data	Large	Yes	AI data platform; 2026 New Grad Software Engineer (Fall 2025-Spring 2026 graduates); partners with major enterprises
+Weights & Biases	https://wandb.ai/site/careers/	MLOps	Medium	Likely	ML experiment tracking (now part of CoreWeave); distributed team; tool-building focus for ML engineers
+Spotify	https://www.lifeatspotify.com/jobs	Media Tech	Large	Yes	Audio streaming leader; Data Scientist Platform Mission roles; 2026 summer internship applications closed but continuation program exists
+Pinterest	https://www.pinterestcareers.com/	Social Media	Large	Likely	Visual discovery platform; Early Career programs for non-traditional backgrounds; engineering and product roles
+Snap	https://careers.snap.com/jobs	Social Media	Large	Yes	Snapchat parent company; Campus Forward Awards winner; Product Manager Intern and engineering roles
+Reddit	https://job-boards.greenhouse.io/reddit	Social Media	Large	Likely	Community platform; Senior Product Manager Safety roles; comprehensive benefits including 401k match
+Discord	https://discord.com/careers	Social Media	Large	Likely	Communication platform; 41 jobs in March 2026; flexible hybrid model SF and Amsterdam; ~36 days PTO
+Roblox	https://careers.roblox.com	Gaming	Large	Yes	Gaming and metaverse platform; 2026 ML Engineer, Data Scientist, Security roles for PhD Early Career; 150M daily active users
+Lyft	https://www.lyft.com/careers	Transportation	Large	Yes	Ride-sharing; Architecture Design Intern Summer 2026; 18 weeks parental leave; Udemy subscription benefit
+Airbnb	https://careers.airbnb.com	Travel Tech	Large	Yes	Home-sharing platform; high-exposure intern projects; flexible work environment; interns on real projects day one
+LinkedIn	https://careers.linkedin.com/	Professional Network	Enterprise	Yes	Professional networking (Microsoft subsidiary); SOAR entry-level program; 19,000+ employees globally
+Zillow	https://www.zillow.com/careers/	Real Estate Tech	Large	Likely	Real estate platform; Fortune 100 Best Companies; remote, hybrid, and office roles; Data Science positions
+Figma	https://www.figma.com/careers/	Design Tech	Large	Likely	Collaborative design platform; ML Infrastructure and Engineering Manager roles; $250-350K engineering salaries
+Notion	https://www.notion.com/careers	Productivity	Large	Likely	Workspace platform; Software Engineer Intern Summer 2026; in-office 3 days/week; AI Applications Engineer roles
+Airtable	https://airtable.com/careers	Productivity	Large	Likely	No-code platform; 2026 New Grad roles requiring in-office 2 days/week; 80% of Fortune 100 use Airtable
+Workday	https://www.workday.com/en-us/company/careers/overview.html	Enterprise SaaS	Enterprise	Yes	HR and finance software; Generation Workday program; internships with real projects; veteran programs
+Datadog	https://careers.datadoghq.com/	Observability	Large	Yes	Cloud monitoring platform; 8,100+ employees; 12+ week internships; NY, Boston, Denver, Paris, Madrid offices
+MongoDB	https://www.mongodb.com/company/careers	Database	Large	Yes	Document database leader; 2026 Security and Engineering Internships; flexible remote work options
+Twilio	https://jobs.twilio.com/careers	Communications	Large	Yes	Communications API platform; work from anywhere policy; 401k matching; comprehensive benefits
+Cloudflare	https://www.cloudflare.com/careers/	Web Infrastructure	Large	Yes	Internet security and performance; Early Talent programs; Technical Program Manager Intern Summer 2026
+Genentech	https://careers.gene.com/us/en	Biotech	Enterprise	Yes	Biotech pioneer (Roche subsidiary); 11,800+ employees; students through PhD programs; R&D and commercial roles
+Moderna	https://modernatx.wd1.myworkdayjobs.com/M_tx	Biotech	Large	Yes	mRNA technology leader; 2026 Co-Op programs; becoming real-time AI company; Norwood MA headquarters
+Tempus	https://www.tempus.com/about-us/careers/	HealthTech	Large	Likely	AI precision medicine; ML Engineers for oncology multimodal AI; 350+ petabytes health data; founded 2015
+Flatiron Health	https://flatiron.com/careers	HealthTech	Large	Likely	Oncology data and analytics (Roche affiliate); 21 jobs Feb 2026; hybrid work; London, Berlin, Tokyo offices
+Waymo	https://careers.withwaymo.com/jobs/search	Autonomous Vehicles	Large	Yes	Autonomous driving (Alphabet); ML Optimization and VLM/LLM roles; Mountain View HQ; @waymo.com email only
+Tesla	https://www.tesla.com/careers	Electric Vehicles	Enterprise	Yes	EV and energy leader; 3,767 open jobs; 99.3% H1B approval rate with 1,102 filings; Austin TX HQ; internships available
