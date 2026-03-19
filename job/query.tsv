@@ -1,0 +1,15 @@
+query	layer	platform	description
+"Data Scientist" entry level	L1	All	Direct match for primary target position at entry level
+"Machine Learning Engineer" junior	L1	All	Direct match for ML Engineer role at junior level
+"Data Scientist" new grad	L1	All	Targets positions specifically for new graduates
+"ML Engineer" entry level	L1	All	Abbreviation variant for ML Engineer positions
+Python SQL Data Scientist	L2	All	Core technical skills combined with target position
+AWS Machine Learning Engineer	L2	All	Cloud platform expertise with ML engineering focus
+NLP Data Scientist	L2	All	Natural Language Processing specialty positions
+A/B testing Data Analyst	L2	All	Experimentation focus with broader analyst role coverage
+ETL Data Engineer	L2	All	Pipeline engineering experience, adjacent role
+Data Science	L3	All	Broadest coverage for data science domain
+Machine Learning	L3	All	General ML domain positions
+Analytics Engineer	L3	All	Related role that values SQL and Python skills
+"Data Scientist" -Senior -Principal -Staff -Lead	L1	LinkedIn	Excludes senior levels to focus on entry positions
+"Machine Learning" -Senior -Director -Manager	L2	LinkedIn	ML positions excluding management and senior roles
