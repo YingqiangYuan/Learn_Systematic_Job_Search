@@ -193,38 +193,38 @@ It's directly relevant—could you refer me or offer an interview?
 ## Systematic Workflow Summary
 
 ```
-┌─────────────────────────────────────────────────────────┐
-│  Prerequisites: Complete Profile Preparation            │
-│  (Resume + Narrative + Objective)                       │
-│  (Completed by Resume / Narrative / Objective Modules)  │
-└─────────────────────────┬───────────────────────────────┘
+┌──────────────────────────────────────────────────────────┐
+│  Prerequisites: Complete Profile Preparation             │
+│  (Resume + Narrative + Objective)                        │
+│  (Completed by Resume / Narrative / Objective Modules)   │
+└─────────────────────────┬────────────────────────────────┘
                           ▼
-┌─────────────────────────────────────────────────────────┐
-│  Module 1: AI Research Tools generate search strategy   │
-│            and target company list                      │
+┌──────────────────────────────────────────────────────────┐
+│  Module 1: AI Research Tools generate search strategy    │
+│            and target company list                       │
 │            → Queries + Filters + Companies + Career Pages│
-└─────────────────────────┬───────────────────────────────┘
+└─────────────────────────┬────────────────────────────────┘
                           ▼
-┌─────────────────────────────────────────────────────────┐
-│  Module 2: AI Controls Your Browser to scrape jobs      │
-│            Based on your background and requirements    │
-│            Daily scrape of latest postings              │
-│            Ranked by personalized fit                   │
-└─────────────────────────┬───────────────────────────────┘
+┌──────────────────────────────────────────────────────────┐
+│  Module 2: AI Controls Your Browser to scrape jobs       │
+│            Based on your background and requirements     │
+│            Daily scrape of latest postings               │
+│            Ranked by personalized fit                    │
+└─────────────────────────┬────────────────────────────────┘
                           ▼
-┌─────────────────────────────────────────────────────────┐
-│  Module 3: AI Controls Your Browser to find contacts    │
-│            Based on your school, applied positions,     │
-│            target companies                             │
-│            Find Recruiters / HMs / Alumni               │
-└─────────────────────────┬───────────────────────────────┘
+┌──────────────────────────────────────────────────────────┐
+│  Module 3: AI Controls Your Browser to find contacts     │
+│            Based on your school, applied positions,      │
+│            target companies                              │
+│            Find Recruiters / HMs / Alumni                │
+└─────────────────────────┬────────────────────────────────┘
                           ▼
-┌─────────────────────────────────────────────────────────┐
-│  Module 4: AI-Assisted Cold Message Outreach            │
-│            Proactive outreach with killer project links │
-│            "I built XX project, directly relevant,      │
-│             could you refer me?"                        │
-└─────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────┐
+│  Module 4: AI-Assisted Cold Message Outreach             │
+│            Proactive outreach with killer project links  │
+│            "I built XX project, directly relevant,       │
+│             could you refer me?"                         │
+└──────────────────────────────────────────────────────────┘
 ```
 
 ---
