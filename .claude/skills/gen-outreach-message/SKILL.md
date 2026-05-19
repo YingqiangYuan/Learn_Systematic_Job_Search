@@ -103,16 +103,60 @@ Use the Angle Library + Routing Rules in the next section.
 
 ## Angle Library (baked into this Skill)
 
-The Skill picks one of these per contact. Each angle has a hook pattern; the actual sentence wording is generated fresh per contact (do not copy these patterns verbatim — they are templates for shape, not text).
+The Skill picks one of these per contact based on the Routing Rules. The key thing that makes messages feel **structurally different** from each other across the batch is the **opener** — not just swapping in different project names. The rules below force structural variety.
 
-| # | Angle | Hook pattern (paraphrase) | Best for |
-|---|---|---|---|
-| A1 | **Company-build overlap** | "Saw your team is building [X from JD]. I shipped [matching project] (link)." | Future Peer, Hiring Manager |
-| A2 | **AI-builder persona + portfolio** | "I'm an AI builder who likes shipping production [X]. Portfolio: link. Your team's work overlaps mine." | HM, Recruiter (fallback) |
-| A3 | **Alumni warmth + project** | "Fellow [School] grad. Just built [project] (link). Saw you're doing [their work] at [Company]." | Alumni |
-| A4 | **Recruiter pitch + JD-matched project** | "Saw you're hiring for [role]. I just shipped [matching project] (link) that maps to the JD." | Recruiter (when fit is concrete) |
-| A5 | **Technical depth signal** | "Noticed your team's work on [their specialty]. I built [related project] tackling similar (link). Brief chat?" | HM (when team direction visible in JD) |
-| A6 | **Recent post / mutual hook** | "Saw your post on [topic]. Took a similar approach in [my project] (link)." | Any category if `recent_activity` provides a hook |
+### Critical rule: gatekeeper vs non-gatekeeper opener
+
+This is the single most important rule. Get this wrong and the batch reads like form letters.
+
+- **Gatekeepers (Recruiter A4, Hiring Manager A5)**: the FIRST sentence MUST name the target role or reference their team's specialty. Recruiters process dozens of candidates a day; if they cannot tell within 2 seconds which req this is about, they pass. The job context belongs in the opener, not the closing ask.
+- **Non-gatekeepers (Future Peer A1, Alumni A3, recent-post hook A6, persona A2)**: the first sentence MUST NOT name the target job title. They are not routing requisitions. Save those characters for the hook. Job context comes later in the ask (e.g., "could you refer me to the [Job Title] req"), where it carries the role naturally.
+
+### Per-angle opener structure
+
+For each angle, the opener has a required structural pattern. Generate fresh sentences per contact; do not copy the examples verbatim.
+
+**A1 — Company-build overlap** (Future Peer, no job title in opener)
+- Opener pattern: `Hi [Name], [identity facet OR observation about their stack/team].`
+- Examples (DO NOT COPY): `Hi Mengying, building agentic systems on AWS Bedrock here.` / `Hi Will, saw you're on the fullstack side of BeaconFire's AI work.`
+- Flow: opener → your matching project + link → one phrase tying to their stack → ask (referral)
+
+**A2 — AI-builder persona + portfolio** (fallback for HM/Recruiter, no job title in opener)
+- Opener pattern: `Hi [Name], [persona statement, 5-10 words].`
+- Examples: `Hi Titi, AI builder shipping production agents on AWS Bedrock.` / `Hi X, focused on shipping LLM eval pipelines and agentic apps.`
+- Flow: opener → recent work + portfolio URL → connection to their work → ask
+
+**A3 — Alumni warmth + project** (Alumni, no job title in opener)
+- Opener pattern: `Hi [Name], fellow [School] grad[, optional identity bit].`
+- Examples: `Hi Sagar, fellow NYU grad here.` / `Hi Thomas, fellow CMU grad working on agentic AI.`
+- Flow: opener → project + link → optional one-line about their team → ask
+
+**A4 — Recruiter pitch + JD-matched project** (Recruiter, MUST name role in opener)
+- Opener pattern: `Hi [Name], on the [Job Title] role at [Company].` OR `Hi [Name], applying to your [Job Title] req.`
+- Examples: `Hi Amit, on the Agentic AI Engineer role at BeaconFire.` / `Hi Yinjie, applying to your Agentic AI Engineer req.`
+- Flow: opener → one-line credential (visa context is fair game here) → matching project + link → ask (route my resume / refer me)
+
+**A5 — Technical depth signal** (HM, MUST reference role OR team specialty in opener)
+- Opener pattern: `Hi [Name], on the [Job Title] role on your team.` OR `Hi [Name], noticed your team's work on [their specialty].`
+- Examples: `Hi Sellina, noticed BeaconFire's Agentic AI work on Vertex AI.` / `Hi Lenny, on the Graduate Data Scientist role on your Boston team.`
+- Flow: opener → your related project + link → ask
+
+**A6 — Recent post / mutual hook** (any category, no job title in opener)
+- Opener pattern: `Hi [Name], saw your post on [their topic].`
+- Examples: `Hi Douglas, saw your post on GenAI for capital markets last week.`
+- Flow: opener → your related work + link → ask
+
+### Identity facet rotation (soft guidance, no hard ratios)
+
+When a message needs an identity statement (most A1, A2, sometimes A3), draw from DIFFERENT facets across the batch rather than reusing one phrase for everyone. Available facets to rotate through:
+
+- **Education**: `MS CS new grad`, `SCU CS grad`
+- **Visa context**: `F1 OPT, H1B sponsorship needed` (use mainly in A4 for recruiters, where it matters; do NOT use in every A1/A3 message)
+- **Stack focus**: `building agentic systems on AWS Bedrock`, `shipping LLM eval pipelines`
+- **Project frame**: `just shipped a RAG agent over Snowflake`, `built a production prompt-eval pipeline`
+- **Persona**: `AI builder focused on production agents`
+
+Goal: across a batch of 10+ messages, no single identity facet should appear in more than roughly half the messages. This is soft guidance, not a hard cap. The real test: re-read the batch end-to-end, does it sound like 10 different people wrote it? If yes, ship. If no, rotate facets and regenerate the offending ones.
 
 ### Routing rules (apply in this order, first match wins)
 
@@ -195,6 +239,11 @@ Before writing the file, scan every message for:
 3. Corporate buzzwords → rewrite.
 4. Char count over channel cap → trim.
 5. Missing link (every message must have one) → add the best-fit link.
+6. **Opener rule check**:
+   - Recruiter (A4) opener contains the job title? If no → rewrite.
+   - Hiring Manager (A5) opener contains the job title OR a reference to their team's specialty? If no → rewrite.
+   - Future Peer / Alumni / A6 / A2 opener does NOT contain the target job title? If yes → rewrite (move the job context into the closing ask).
+7. **Batch read-through**: re-read all generated messages end-to-end. Do they sound like 10 different people wrote them, or like one template with project names swapped? If the latter, rotate identity facets (see Angle Library) and regenerate the most uniform-feeling messages.
 
 Do not lower the bar. Re-generate the offending message rather than ship a violation.
 
