@@ -12,4 +12,4 @@ Building on your profile setup, learn two AI slash commands for search strategy 
 
 ## 03-Build-Your-AI-Job-Search-System
 
-Upgrade the LinkedIn workflow from template substitution to Agent Skills. Three Slash Commands (`gen-job-search-prompt`, `gen-contact-finder-prompt`, `gen-outreach-message`) analyze your profile, ask clarifying questions, and dynamically generate higher-quality prompts. The outreach Skill writes finished messages directly using per-category routing and strict anti-AI-cliche style rules. Deliverable: weekly applications tracked in a Google Sheet shared with your instructor.
+Upgrade the LinkedIn workflow from template substitution to Agent Skills. Three Slash Commands (`gen-job-search-prompt`, `gen-contact-finder-prompt`, `gen-outreach-message`) analyze your profile, ask clarifying questions, and dynamically generate higher-quality prompts. The outreach Skill writes finished messages directly using per-category routing and strict anti-AI-cliche style rules. Deliverable: a personal weekly cadence tracked in your own Google Sheet. Mentor/family collaboration is deferred to the next lesson.

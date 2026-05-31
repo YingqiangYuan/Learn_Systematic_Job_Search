@@ -326,13 +326,12 @@ This lesson is not just an exercise. The point is for you to **actually start sy
 1. **Run the three tools once a week** — find new jobs, pick 2-3 of the most attractive companies, find contacts for each, batch-generate outreach messages
 2. **Maintain a Google Sheet tracking every application** — copy the 19-column TSV header from tool 1's output as your sheet header; one row per new application. Sheet name suggestion: `[Your Name] - Job Tracker`
 3. **Update weekly** — application date, application status (Applied / Interviewing / Rejected / Offer), company contact (who you reached out to and the reply state)
-4. **Share the Google Sheet with your instructor with Edit permission** — this way your instructor can see your progress at any time and leave specific cell-level feedback
 
-> Don't know your instructor's email? Ask them.
-
-Why Google Sheets and not something else? It's cross-device, supports sorting and filtering, and lets your instructor leave inline comments. Far better than tracking applications in your head, chat threads, or email drafts.
+Why Google Sheets and not something else? It's cross-device, supports sorting and filtering, and is easy to share later if you ever want to. Far better than tracking applications in your head, chat threads, or email drafts.
 
 **This is the only mandatory deliverable for this lesson.** Learning the three tools without applying = no learning happened.
+
+> **Want to bring in a mentor or a parent?** If you're planning to co-edit your resume with a mentor, or have a family member help with the grunt work (opening links, uploading the right PDF, filling out forms), that's a separate workflow covered in the next lesson (Branch 04). For now, focus on getting the **solo workflow** running cleanly on your own. Don't rush to spin up a shared collaboration repo or share your sheet yet — wait until you've finished the next lesson and set everything up together.
 
 ---
 
